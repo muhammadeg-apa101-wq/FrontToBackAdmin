@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\baloglan\\Desktop\\C# task\\AdminFrontToBack\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A41CBE35-3B3E-4E53-BB76-DC4E444D641B}|AdminFrontToBack\\AdminFrontToBack.csproj|c:\\users\\baloglan\\desktop\\c# task\\adminfronttoback\\adminfronttoback\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A41CBE35-3B3E-4E53-BB76-DC4E444D641B}|AdminFrontToBack\\AdminFrontToBack.csproj|solutionrelative:adminfronttoback\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A41CBE35-3B3E-4E53-BB76-DC4E444D641B}|AdminFrontToBack\\AdminFrontToBack.csproj|c:\\users\\baloglan\\desktop\\c# task\\adminfronttoback\\adminfronttoback\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A41CBE35-3B3E-4E53-BB76-DC4E444D641B}|AdminFrontToBack\\AdminFrontToBack.csproj|solutionrelative:adminfronttoback\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A41CBE35-3B3E-4E53-BB76-DC4E444D641B}|AdminFrontToBack\\AdminFrontToBack.csproj|c:\\users\\baloglan\\desktop\\c# task\\adminfronttoback\\adminfronttoback\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A41CBE35-3B3E-4E53-BB76-DC4E444D641B}|AdminFrontToBack\\AdminFrontToBack.csproj|solutionrelative:adminfronttoback\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\C# task\\AdminFrontToBack\\AdminFrontToBack\\Program.cs",
+              "RelativeDocumentMoniker": "AdminFrontToBack\\Program.cs",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\C# task\\AdminFrontToBack\\AdminFrontToBack\\Program.cs",
+              "RelativeToolTip": "AdminFrontToBack\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwB4AAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T17:55:27.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\C# task\\AdminFrontToBack\\AdminFrontToBack\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "AdminFrontToBack\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\C# task\\AdminFrontToBack\\AdminFrontToBack\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "AdminFrontToBack\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAABACAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T17:50:26.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\baloglan\\Desktop\\C# task\\AdminFrontToBack\\AdminFrontToBack\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "AdminFrontToBack\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\baloglan\\Desktop\\C# task\\AdminFrontToBack\\AdminFrontToBack\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "AdminFrontToBack\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T16:59:17.851Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
